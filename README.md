@@ -23,7 +23,7 @@ Free offline **Stockfish 19** chess game analyzer for **macOS (Apple Silicon & I
 
 Grab the latest release from [Releases](https://github.com/mhdws/chessanalyzer-desktop/releases):
 
-- **macOS (Apple Silicon M1–M4 & Intel, macOS 12+):** `ChessAnalyzer-0.4.0-macos-universal.dmg`
+- **macOS (Apple Silicon M1+ & Intel, macOS 12+):** `ChessAnalyzer-0.4.0-macos-universal.dmg`
 - **Windows 10 & 11 (64-bit x64):** `ChessAnalyzer-0.4.0-windows-x64.msi` (installer) or `ChessAnalyzer-0.4.0-windows-x64-portable.zip` (portable)
 
 ### First-launch notes
